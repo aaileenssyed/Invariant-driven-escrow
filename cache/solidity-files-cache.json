@@ -1,0 +1,77 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "F:\\project\\invariant-driven-escrow (3)\\contracts\\EscrowSecure.sol": {
+      "lastModificationDate": 1772399588497,
+      "contentHash": "666842b3ef07090947815cb51f4d7f6c",
+      "sourceName": "contracts/EscrowSecure.sol",
+      "solcConfig": {
+        "version": "0.8.28",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "cancun",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.28"
+      ],
+      "artifacts": [
+        "EscrowSecure"
+      ]
+    },
+    "F:\\project\\invariant-driven-escrow (3)\\contracts\\EscrowVulnerable.sol": {
+      "lastModificationDate": 1772399588434,
+      "contentHash": "3eef2f4af1cc1072e797da115bb12825",
+      "sourceName": "contracts/EscrowVulnerable.sol",
+      "solcConfig": {
+        "version": "0.8.28",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "cancun",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.28"
+      ],
+      "artifacts": [
+        "EscrowVulnerable"
+      ]
+    }
+  }
+}

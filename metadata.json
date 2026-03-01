@@ -1,0 +1,5 @@
+{
+  "name": "Invariant-Driven Escrow",
+  "description": "A demonstration of secure vs vulnerable ETH escrow smart contracts with invariant enforcement.",
+  "requestFramePermissions": []
+}
